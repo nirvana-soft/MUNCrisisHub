@@ -1,0 +1,12 @@
+/* 01 · Directive Desk — Workbench shell, opened on a three-pane inbox:
+   directive list, the directive itself, and the ruling form beside it. */
+.bar-right { display: flex; align-items: center; gap: 14px; }
+.clock { font: 500 12px var(--mono); padding: 3px 9px; border-radius: 7px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.clock::before { content: 'In-game '; color: var(--muted); font-weight: 400; }
+body[data-section="directives"] .main, body[data-section="directives"] .page-head,
+body[data-section="composer"] .main, body[data-section="composer"] .page-head { max-width: 1480px; }
+body[data-section="directives"] .page-head { padding-bottom: 16px; }
+.desk-list { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; }
+.desk .rule { position: sticky; top: 16px; }
+@media (max-width: 1280px) { .desk .rule { position: static; } }
+@media (max-width: 860px) { .desk-list { position: static; max-height: none; } .clock { display: none; } }

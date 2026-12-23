@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage · MUN Crisis Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="rail">
+      <a class="brand" href="#settings"><img src="./assets/wordmark-light.png" alt="MUN Crisis Hub management"></a>
+      <div class="scenario-chip">
+        <span class="label">Scenario</span>
+        <strong data-scenario></strong>
+        <span class="live"><i aria-hidden="true"></i>Live · rev <span data-revision></span></span>
+      </div>
+      <p class="rail-label">Administration</p>
+      <nav class="nav" data-nav aria-label="Management sections"></nav>
+      <div class="rail-foot">
+        <a href="#settings" class="rail-link">↗ Open public site</a>
+        <span class="who"><b>AD</b> admin · Site administrator</span>
+      </div>
+    </aside>
+    <div class="work">
+      <header class="statusbar">
+        <span class="crumb">Manage <i>/</i> <span data-scenario></span></span>
+        <span class="status"><i aria-hidden="true"></i>All changes saved</span>
+      </header>
+      <div class="page-head">
+        <p class="eyebrow" data-eyebrow></p>
+        <h1 data-title></h1>
+        <p class="desc" data-desc></p>
+      </div>
+      <main id="main" class="main" data-main tabindex="-1"></main>
+    </div>
+  </div>
+  <script src="./data.js"></script>
+  <script src="./render.js"></script>
+</body>
+</html>

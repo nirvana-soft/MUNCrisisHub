@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage · MUN Crisis Hub</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#settings"><img src="./assets/wordmark-dark.png" alt="MUN Crisis Hub management"></a>
+    <span class="top-scenario"><span>Scenario</span> <strong data-scenario></strong></span>
+    <span class="top-status">Saved · rev <span data-revision></span></span>
+    <a class="top-link" href="#settings">Public site</a>
+  </header>
+  <div class="shell">
+    <aside class="index">
+      <p class="index-label">Index</p>
+      <nav class="nav" data-nav aria-label="Management sections"></nav>
+    </aside>
+    <div class="work">
+      <div class="page-head">
+        <p class="eyebrow" data-eyebrow></p>
+        <h1 data-title></h1>
+        <p class="desc" data-desc></p>
+      </div>
+      <main id="main" class="main" data-main tabindex="-1"></main>
+    </div>
+  </div>
+  <script src="./data.js"></script>
+  <script src="./render.js"></script>
+</body>
+</html>

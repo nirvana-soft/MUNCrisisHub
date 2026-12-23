@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage · MUN Crisis Hub</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./design.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <a class="brand" href="#directives"><img src="./assets/wordmark-dark.png" alt="MUN Crisis Hub management"></a>
+        <button type="button" class="scenario-switch" aria-label="Scenario: Feature preview">
+          <span class="dot" aria-hidden="true"></span><span data-scenario></span><span class="chev" aria-hidden="true">⌄</span>
+        </button>
+        <label class="jump">
+          <span class="sr">Jump to section</span>
+          <input type="search" placeholder="Jump to…" data-jump autocomplete="off">
+          <kbd>Ctrl K</kbd>
+        </label>
+        <nav class="nav" data-nav aria-label="Management sections"></nav>
+        <p class="no-match" data-nomatch hidden>No section matches.</p>
+        <div class="sidebar-foot">
+          <a href="#directives">Public site ↗</a>
+          <span class="who"><b>AK</b>Academic lead</span>
+        </div>
+      </div>
+    </aside>
+    <div class="work">
+      <header class="bar">
+        <span class="crumb"><span data-scenario></span> <i>/</i> <span class="here" data-title-crumb></span></span>
+        <span class="bar-right"><span class="clock">27 Oct 1961 · 18:30</span><span class="saved">Saved · rev <span data-revision></span></span></span>
+      </header>
+      <div class="page-head">
+        <p class="eyebrow" data-eyebrow></p>
+        <h1 data-title></h1>
+        <p class="desc" data-desc></p>
+      </div>
+      <main id="main" class="main" data-main tabindex="-1"></main>
+    </div>
+  </div>
+  <script>
+    window.DESIGN = {
+      home: 'directives',
+      sections: ['directives', 'composer', 'session', 'settings', 'countries', 'dates', 'layers', 'assets', 'plans', 'effects', 'linked'],
+      groups: { directives: 'Committee', settings: 'Scenario', assets: 'Economy', effects: 'Effects' }
+    };
+  </script>
+  <script src="./data.js"></script>
+  <script src="./render.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "lhm": 1,
+  "type": "node",
+  "name": "MUN Crisis Hub",
+  "port": 5180,
+  "entry": "server/server.mjs",
+  "nodeArgs": ["--env-file-if-exists=.env"],
+  "env": { "NODE_ENV": "production" },
+  "startTimeout": 15
+}

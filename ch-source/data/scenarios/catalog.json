@@ -1,0 +1,35 @@
+{
+  "defaultSlug": "preview",
+  "scenarios": [
+    {
+      "slug": "preview",
+      "name": "Feature preview",
+      "description": "Country-specific marker preview",
+      "createdUtc": "2026-10-26T09:02:24.8274373Z",
+      "creatorUserId": 0,
+      "managerUserIds": [],
+      "visitorUserIds": [
+        2,
+        1
+      ]
+    },
+    {
+      "slug": "ww",
+      "name": "ww",
+      "description": "",
+      "createdUtc": "2026-11-16T17:33:20.751Z",
+      "creatorUserId": 1,
+      "managerUserIds": [],
+      "visitorUserIds": []
+    },
+    {
+      "slug": "yugoslavia",
+      "name": "Yugoslavia",
+      "description": "Collapse of Yugoslavia, 1991-1995. Six republics and SAP Kosovo.",
+      "createdUtc": "2026-12-23T12:44:31.145118Z",
+      "creatorUserId": 1,
+      "managerUserIds": [],
+      "visitorUserIds": []
+    }
+  ]
+}

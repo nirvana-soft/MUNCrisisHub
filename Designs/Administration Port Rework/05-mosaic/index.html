@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage · MUN Crisis Hub</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#settings"><img src="./assets/wordmark-dark.png" alt="MUN Crisis Hub management"></a>
+    <span class="scenario"><small>Scenario</small><strong data-scenario></strong></span>
+    <div class="top-right">
+      <span class="saved">Saved · rev <span data-revision></span></span>
+      <a class="public" href="#settings">Public site ↗</a>
+      <span class="avatar" title="admin · Site administrator">AD</span>
+    </div>
+  </header>
+  <div class="page">
+    <nav class="nav" data-nav aria-label="Management sections"></nav>
+    <section class="workspace" aria-labelledby="section-title">
+      <div class="page-head">
+        <div>
+          <p class="eyebrow" data-eyebrow></p>
+          <h1 id="section-title" data-title></h1>
+        </div>
+        <p class="desc" data-desc></p>
+      </div>
+      <main id="main" class="main" data-main tabindex="-1"></main>
+    </section>
+  </div>
+  <script src="./data.js"></script>
+  <script src="./render.js"></script>
+  <script>
+    // Design-only: give each section tile a live count from the sample data.
+    (() => {
+      const M = window.MOCK;
+      const planned = Object.keys(M.plans).length;
+      const counts = {
+        settings: ['rev', M.scenario.revision], countries: ['', M.countries.length], dates: ['', M.dates.length],
+        layers: ['', M.mapLayers.length], assets: ['', M.equipment.length + M.resourceTypes.length],
+        plans: ['', `${planned}/${M.countries.length}`], effects: ['', M.globalEffects.length], linked: ['', M.linkedEffects.length]
+      };
+      document.querySelectorAll('.nav-link').forEach(a => {
+        const [pre, n] = counts[a.dataset.key];
+        a.insertAdjacentHTML('beforeend', `<span class="nav-count">${pre ? `<small>${pre}</small>` : ''}${n}</span>`);
+      });
+    })();
+  </script>
+</body>
+</html>

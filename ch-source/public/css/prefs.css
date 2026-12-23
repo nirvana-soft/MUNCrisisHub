@@ -1,0 +1,61 @@
+/* Account preferences (js/prefs.js sets these attributes on <html>). Loaded on both the public and the
+   manage site, after their own stylesheets. */
+
+/* Interface size: scales everything, text and spacing together. */
+html:not([data-ui-scale="100"]) body { zoom: var(--ui-zoom, 1); }
+/* The manage sidebar fills the window height; under zoom 100vh would come out scaled. */
+
+html.manage-look:not([data-ui-scale="100"]) .sidebar { height: calc(100vh / var(--ui-zoom, 1)); }
+
+/* Reduced motion. */
+html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-motion="reduce"] *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+
+/* Compact density: tighter panels, rows and fields. */
+html[data-density="compact"] .panel { padding: 14px 16px; }
+html[data-density="compact"] .panel.padded { padding: 14px 16px; }
+html[data-density="compact"] .table th, html[data-density="compact"] .table td,
+html[data-density="compact"] .data-table th, html[data-density="compact"] .data-table td { padding-top: 6px; padding-bottom: 6px; }
+html[data-density="compact"] .logistics-compact-table th, html[data-density="compact"] .logistics-compact-table td { padding-top: 6px; padding-bottom: 6px; }
+html[data-density="compact"] .main { padding-top: 12px; }
+html[data-density="compact"] .page-head { padding-top: 14px; padding-bottom: 10px; }
+html[data-density="compact"] .page-head h1 { font-size: 24px; }
+html[data-density="compact"] .stats { gap: 10px; }
+html[data-density="compact"] .stat { padding: 10px 14px; }
+html[data-density="compact"] .nav-link { height: 32px; }
+html[data-density="compact"] .split, html[data-density="compact"] .desk { gap: 12px; }
+html[data-density="compact"] .dir-scroll { gap: 8px; padding-top: 10px; padding-bottom: 12px; }
+html[data-density="compact"] .content { padding: 16px; }
+
+/* Small sidebar (manage site): a narrower rail with smaller icons. */
+html[data-sidebar-size="small"] .shell:not(.rail-open) { grid-template-columns: 60px minmax(0, 1fr); }
+html[data-sidebar-size="small"] .shell.rail-open { grid-template-columns: 188px minmax(0, 1fr); }
+html[data-sidebar-size="small"] .sidebar { padding-left: 8px; }
+html[data-sidebar-size="small"] .sidebar-card { padding: 10px 6px; }
+html[data-sidebar-size="small"] .brand img { width: 26px; }
+html[data-sidebar-size="small"] .nav-link { height: 32px; }
+html[data-sidebar-size="small"] .nav-link .ico, html[data-sidebar-size="small"] .rail-btn .ico { width: 16px; height: 16px; }
+html[data-sidebar-size="small"] .rail-btn { width: 34px; height: 30px; }
+html[data-sidebar-size="small"] .rail-open .rail-btn { width: 100%; }
+html[data-sidebar-size="small"] .rail-open .nav-label { font-size: 13px; }
+html[data-sidebar-size="small"] .nav-badge { top: 0; right: 2px; }
+
+/* Preferences page */
+.prefs-tabs { margin-bottom: 18px; }
+.prefs-panel { max-width: 720px; }
+.prefs-group { display: grid; gap: 2px; margin: 0; padding: 0; border: 0; }
+.prefs-group + .prefs-group { margin-top: 18px; }
+.prefs-group > legend { padding: 0; margin-bottom: 6px; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; opacity: .7; }
+.pref-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 18px; align-items: center; padding: 10px 0; border-top: 1px solid rgb(0 0 0 / .08); }
+.pref-row:first-of-type { border-top: 0; }
+.pref-text strong { display: block; font-weight: 600; }
+.pref-text small { display: block; opacity: .7; font-size: 12px; line-height: 1.4; }
+.pref-choices { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 3px; border: 1px solid rgb(0 0 0 / .1); border-radius: 10px; background: rgb(0 0 0 / .03); }
+.pref-choices label { position: relative; cursor: pointer; }
+.pref-choices input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.pref-choices span { display: block; padding: 5px 11px; border-radius: 7px; font-size: 13px; white-space: nowrap; }
+.pref-choices input:checked + span { background: #fff; box-shadow: 0 1px 2px rgb(0 0 0 / .12), 0 0 0 1px rgb(0 0 0 / .08); font-weight: 600; }
+.pref-choices input:focus-visible + span { outline: 2px solid currentColor; outline-offset: 1px; }
+.pref-choices input:disabled + span { opacity: .5; cursor: progress; }
+.prefs-foot { display: flex; align-items: center; gap: 12px; margin-top: 18px; padding-top: 14px; border-top: 1px solid rgb(0 0 0 / .08); }
+.prefs-foot small { opacity: .7; }
+@media (max-width: 640px) { .pref-row { grid-template-columns: 1fr; } }

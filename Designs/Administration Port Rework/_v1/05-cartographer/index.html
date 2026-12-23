@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage · MUN Crisis Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Syne:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="side">
+      <a class="brand" href="#settings"><img src="./assets/wordmark-light.png" alt="MUN Crisis Hub management"></a>
+      <div class="bearing">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="M20 5 24 20 20 35 16 20Z" fill="currentColor" fill-opacity=".85"/><path d="M20 5 24 20H16Z" fill="#e8c98f"/></svg>
+        <div><span>Charting</span><strong data-scenario></strong></div>
+      </div>
+      <nav class="route" data-nav aria-label="Management sections"></nav>
+      <div class="side-foot">
+        <span class="sync">Saved · rev <span data-revision></span></span>
+        <a href="#settings">Public site ↗</a>
+      </div>
+    </aside>
+    <div class="work">
+      <div class="page-head">
+        <p class="eyebrow" data-eyebrow></p>
+        <h1 data-title></h1>
+        <p class="desc" data-desc></p>
+      </div>
+      <main id="main" class="main" data-main tabindex="-1"></main>
+    </div>
+  </div>
+  <script src="./data.js"></script>
+  <script src="./render.js"></script>
+</body>
+</html>

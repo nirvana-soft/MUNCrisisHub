@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "Designs/Administration Port Rework/04-quartermaster/index.html"
+        ],
+        "createdAt": "2026-11-26T20:02:45.614Z",
+        "reason": "Claude: khaki canvas is the core concept of the Quartermaster military-supply direction"
+      },
+      {
+        "rule": "overused-font",
+        "value": "space grotesk",
+        "files": [
+          "Designs/Administration Port Rework/04-night-desk/index.html"
+        ],
+        "createdAt": "2026-11-26T20:14:43.136Z",
+        "reason": "Claude: Night Desk deliberately reuses the live site's fonts (ch-source/public/css/site.css uses Space Grotesk)"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "Designs/Administration Port Rework/06-dossier-sidebar/index.html"
+        ],
+        "createdAt": "2026-11-26T20:14:43.369Z",
+        "reason": "Claude: user asked for the 02 Dossier style (paper palette) as a sidebar version"
+      }
+    ]
+  }
+}

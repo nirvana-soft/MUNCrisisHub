@@ -1,0 +1,17 @@
+/* 02 · Session Control — Workbench shell with the simulation clock pinned above every page:
+   in-game date, year progress, submissions toggle and "Advance" are always one click away. */
+.live { font: 500 10px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--green); border: 1px solid #cfe6d8; background: var(--green-bg); border-radius: 5px; padding: 1px 5px; }
+.scenario-switch .dot { animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .35; } }
+.session-bar { position: sticky; top: 0; z-index: 5; height: auto; padding: 12px 36px; background: rgb(247 247 248 / .88); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.session-bar > div { width: 100%; max-width: 1168px; }
+.session-bar .session-strip { padding: 8px 8px 8px 14px; }
+.page-head { padding-top: 24px; }
+.page-head .eyebrow { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.page-head .saved { font-size: 12px; }
+.ss-years li.now { position: relative; }
+@media (prefers-reduced-motion: reduce) { .scenario-switch .dot { animation: none; } }
+@media (max-width: 860px) {
+  .session-bar { position: static; padding: 10px 16px; }
+  .session-bar .session-strip { gap: 12px; }
+}

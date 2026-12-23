@@ -1,0 +1,61 @@
+{
+  "nextUserId": 3,
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "role": "SiteAdmin",
+      "password": {
+        "algo": "scrypt",
+        "salt": "TFv3/RDgwyJ/ex8csTkdeQ==",
+        "hash": "yXu65MfaABJgZRBrouCcCxPI8OWfHcuq6k1ZBitBm7c="
+      },
+      "legacyPassword": {
+        "salt": "lICv6NV8aFshdaeuAqpRzg==",
+        "hash": "rJtoVn6hbaCApkz2ZMTukGzJBRc3nhxHLwrRTgHd1mA=",
+        "source": "histoatlas-v1.12"
+      },
+      "prefs": {
+        "scale": "100",
+        "density": "comfortable",
+        "sidebar": "expanded",
+        "sidebarSize": "regular",
+        "motion": "full",
+        "home": "board",
+        "directiveOpen": "preview"
+      }
+    },
+    {
+      "id": 2,
+      "username": "preview-visitor",
+      "role": "User",
+      "password": null,
+      "legacyPassword": {
+        "salt": "7zbBnZh+e2vNP7mmqP+G+Q==",
+        "hash": "BhXjMUWxGY42DHLB3iy1FhhK6YZPg3cDZ41HIgylY3o=",
+        "source": "histoatlas-v1.12"
+      }
+    }
+  ],
+  "countryCredentials": [
+    {
+      "name": "Egypt",
+      "revision": 4,
+      "password": null,
+      "legacyProtected": "v2:CfDJ8GBPW86mQElHlMPGWD5EtLhb9iz9pZkKTGwPzJR4l5GCLvqhegqhe1mO5Ie9W9jtyZoLRScAlilt2IIRb4C8mJIqnpSAosuoJxw04-MTqGe_cfYKGs-JIYTYFygoZ1fppQ"
+    },
+    {
+      "name": "USA",
+      "revision": 2,
+      "password": null,
+      "legacyProtected": "v2:CfDJ8GBPW86mQElHlMPGWD5EtLgPtJlew3oavsMTY-jtGJkJbDeHQd5JnXyC_XeiMO2nORT0kiV4L3wVbDABNvM26vFMMCekahnMbaEC4O8DkR2qoWUOaMZN4-E_6dEJgZha-g"
+    },
+    {
+      "name": "Britain",
+      "revision": 2,
+      "password": null,
+      "legacyProtected": "v2:CfDJ8GBPW86mQElHlMPGWD5EtLioXgWU_yUgFL9gsvBzIqcoTU60HxE_4Ue-TnUTJ0fjpOmf_Uiwu5-6aFM-gi5fYzw9YMvRfHhZ6S6-5oPusePE-wwKhbgltiD1sjsNhKv6dA"
+    }
+  ],
+  "licenseKeys": []
+}

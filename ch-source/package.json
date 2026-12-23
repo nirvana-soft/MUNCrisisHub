@@ -1,0 +1,7 @@
+{
+  "name": "mun-crisis-hub",
+  "private": true,
+  "description": "MUN Crisis Hub: crisis committee simulation (public site + manage.* site). Zero dependencies.",
+  "engines": { "node": ">=22.5" },
+  "scripts": { "start": "node server/server.mjs" }
+}

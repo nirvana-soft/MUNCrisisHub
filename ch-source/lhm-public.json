@@ -1,0 +1,14 @@
+{
+  "lhmpublic": 1,
+  "type": "node",
+  "site": "crisis-hub",
+  "name": "MUN Crisis Hub",
+  "entry": "server/server.mjs",
+  "nodeArgs": ["--env-file-if-exists=.env"],
+  "node": 22,
+  "install": "none",
+  "data": ["data"],
+  "healthPath": "/api/health",
+  "env": { "NODE_ENV": "production", "TRUST_PROXY": "1" },
+  "exclude": [".impeccable", "*.cmd"]
+}

@@ -1,0 +1,38 @@
+/* 05 · Review Board — Workbench collapsed to an icon rail so the directive pipeline gets the full width.
+   Directives move left to right; picking a card opens the inspector with the next step. */
+.shell { grid-template-columns: 76px minmax(0, 1fr); }
+.sidebar-card { align-items: center; padding: 14px 8px; }
+.brand { padding: 0 0 12px; }
+.brand img { width: 32px; border-radius: 8px; }
+.nav { width: 100%; }
+.nav-group { height: 1px; margin: 8px 10px; background: var(--line-strong); font-size: 0; }
+.nav-link { position: relative; grid-template-columns: 1fr; justify-items: center; height: 40px; padding: 0; }
+.nav-link .ico { width: 18px; height: 18px; }
+.nav-label { position: absolute; left: calc(100% + 10px); top: 50%; transform: translateY(-50%); padding: 4px 9px; border-radius: 7px; background: var(--ink); color: #fff; font-size: 12px; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .12s; z-index: 10; }
+.nav-link:hover .nav-label, .nav-link:focus-visible .nav-label { opacity: 1; }
+.nav-badge { position: absolute; top: 2px; right: 6px; min-width: 16px; height: 16px; padding: 0 4px; font-size: 10px; }
+.sidebar-foot { padding: 12px 0 0; justify-content: center; }
+.sidebar { padding-right: 0; }
+.sidebar-card { overflow: visible; }
+
+.bar { gap: 20px; }
+.bar .crumb { display: flex; align-items: center; gap: 0; white-space: nowrap; }
+.bar-mark { width: 92px; margin-right: 14px; }
+.bar .jump { flex: 1; max-width: 420px; margin: 0; }
+.bar .jump input { background: var(--surface); box-shadow: var(--shadow); }
+.bar-right { display: flex; align-items: center; gap: 12px; }
+.clock { font: 500 12px var(--mono); padding: 3px 9px; border-radius: 7px; background: var(--ink); color: #fff; }
+.no-match { padding: 0 36px; }
+.main, .page-head { max-width: none; }
+body[data-section="board"] .page-head { padding-bottom: 16px; }
+@media (max-width: 1100px) { .bar-mark, .clock { display: none; } }
+@media (max-width: 860px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  .sidebar-card { flex-direction: row; align-items: center; padding: 8px; gap: 8px; }
+  .brand { padding: 0; }
+  .nav-group, .sidebar-foot { display: none; }
+  .nav-link { width: 40px; flex: none; }
+  .nav-label { display: none; }
+  .bar { flex-wrap: wrap; height: auto; padding-block: 10px; }
+  .bar .jump { display: block; order: 3; flex-basis: 100%; max-width: none; }
+}
